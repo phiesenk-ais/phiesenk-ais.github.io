@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乱最新的小说_乱新作连载_乱玄幻作家作品</title>
+<meta name="description" content="乱最新的小说专题集，梳理乱新作连载进度、章节目录、人物设定与读者点评，提供乱作品线、更新动态与追更指引。">
+<meta name="keywords" content="乱最新的小说,乱新作,乱玄幻,乱作品,乱连载">
+<link rel="canonical" href="https://example.com/luanzuixinxiaoshuo">
+<style>
+:root{
+  --brand:#2b3ea8;
+  --brand-dark:#1d2a75;
+  --brand-soft:#e8ecfb;
+  --accent:#e0703a;
+  --accent-soft:#fdeee6;
+  --ink:#1c2233;
+  --ink-2:#465070;
+  --muted:#7b859e;
+  --line:#dfe3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,34,51,.08);
+  --shadow-lg:0 14px 40px rgba(28,34,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.6rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-soft);padding:.3rem .7rem;border-radius:999px;margin-bottom:.8rem;font-weight:700;
+}
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#5b6fe0);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;box-shadow:0 4px 12px rgba(43,62,168,.35);
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .72rem;border-radius:8px;color:var(--ink-2);font-weight:600;font-size:.94rem;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;cursor:pointer;
+  font-size:1.1rem;color:var(--ink);
+}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 1.1rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+}
+/* ============ Hero ============ */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(43,62,168,.16),transparent 62%),
+    radial-gradient(700px 380px at 6% 108%,rgba(224,112,58,.13),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef2fc);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:1.8rem}}
+.hero h1{margin-bottom:.5rem}
+.hero-lead{font-size:1.05rem;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:10px;font-weight:700;
+  font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;text-align:center;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,62,168,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow-lg);overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card-body{padding:1.1rem 1.2rem 1.2rem}
+.hero-card-body h3{margin-bottom:.3rem}
+.hero-card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.76rem;color:var(--brand-dark);background:var(--brand-soft);padding:.22rem .6rem;border-radius:999px;font-weight:600;
+}
+.tag.accent{color:#8a3b14;background:var(--accent-soft)}
+/* ============ Section ============ */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.sec-head p{color:var(--ink-2);max-width:62ch;margin:0}
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* search */
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-bar input{
+  flex:1 1 260px;min-width:0;padding:.7rem .95rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-bar input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(43,62,168,.12)}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.4rem .9rem;border-radius:999px;
+  font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;color:var(--muted);padding:1.2rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.show{display:block}
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(268px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d2f0}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;font-size:1.06rem}
+.card-body p{font-size:.89rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.7rem;font-size:.8rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a3b14}
+.like-btn.pop{animation:pop .32s ease}
+@keyframes pop{0%{transform:scale(1)}55%{transform:scale(1.14)}100%{transform:scale(1)}}
+/* progress */
+.progress-list{display:grid;gap:1rem}
+.progress-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:.2s;
+}
+.progress-item:hover{border-color:#c9d2f0;box-shadow:var(--shadow)}
+.pnum{
+  width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:1rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.pinfo h3{font-size:1rem;margin-bottom:.15rem}
+.pinfo p{font-size:.86rem;color:var(--ink-2);margin:0}
+.pstate{font-size:.78rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;white-space:nowrap}
+.state-done{background:#e3f6ea;color:#1c6b3a}
+.state-live{background:var(--accent-soft);color:#8a3b14}
+.state-next{background:var(--brand-soft);color:var(--brand-dark)}
+@media(max-width:640px){
+  .progress-item{grid-template-columns:auto 1fr;gap:.75rem}
+  .pstate{grid-column:2;justify-self:start}
+}
+/* article / critique */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;
+  transition:.22s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c9d2f0}
+.post h3{font-size:1.05rem;margin-bottom:.4rem}
+.post p{font-size:.9rem;color:var(--ink-2);flex:1}
+.post-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;border-top:1px solid var(--line);padding-top:.75rem}
+.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .8rem;font-size:.8rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.fav-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{flex:0 0 auto;transition:transform .22s;color:var(--brand);font-size:.9rem}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{padding:.2rem 0 1rem;font-size:.92rem;color:var(--ink-2);margin:0;border-top:1px solid var(--line);padding-top:.85rem}
+/* community */
+.community{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem}
+@media(max-width:860px){.community{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comment{
+  display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px solid var(--line);
+}
+.comment:last-child{border-bottom:none}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;font-weight:800;font-size:.85rem;
+  color:#fff;background:linear-gradient(135deg,var(--brand),#6b7ff0);
+}
+.comment-body p{font-size:.9rem;color:var(--ink-2);margin:.15rem 0 .3rem}
+.comment-body b{font-size:.9rem}
+.comment-meta{font-size:.75rem;color:var(--muted)}
+.more-comments{margin-top:.9rem;width:100%}
+.hidden-comment{display:none}
+.hidden-comment.show{display:flex}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2)}
+.side-list li:last-child{border-bottom:none}
+.side-list li b{display:block;color:var(--ink);font-size:.93rem}
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand),#4a5fd6);border-radius:18px;color:#fff;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+@media(max-width:820px){.subscribe{grid-template-columns:1fr}}
+.subscribe h2{color:#fff}
+.subscribe p{color:rgba(255,255,255,.88);margin-bottom:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;min-width:0;padding:.75rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7)}
+.sub-form input:focus{outline:none;background:rgba(255,255,255,.2);border-color:#fff}
+.sub-form button{background:#fff;color:var(--brand-dark);border:none;padding:.75rem 1.3rem;border-radius:10px;font-weight:800;cursor:pointer;transition:.2s}
+.sub-form button:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.sub-msg{font-size:.85rem;margin-top:.6rem;color:rgba(255,255,255,.92);min-height:1.2em}
+/* footer */
+.site-footer{background:#141a2e;color:#c3cbdf;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.04em}
+.site-footer a{color:#c3cbdf;font-size:.88rem;display:block;padding:.22rem 0;transition:.2s}
+.site-footer a:hover{color:#fff;padding-left:.2rem}
+.site-footer p{font-size:.87rem;color:#9aa5c0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8d98b4}
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(43,62,168,.4);
+  opacity:0;visibility:hidden;transition:.25s;z-index:70;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);background:#141a2e;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;opacity:0;visibility:hidden;
+  transition:.25s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="乱最新的小说 首页">
+      <span class="logo-mark">乱</span>
+      <span>乱最新的小说</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">作品速览</a>
+      <a href="#works">最新连载</a>
+      <a href="#roadmap">更新节奏</a>
+      <a href="#review">作品点评</a>
+      <a href="#faq">追更问答</a>
+      <a href="#community">读者社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">作者专题 · 2026年12月更新</span>
+        <h1 id="heroTitle">乱最新的小说：一份持续更新的追更地图</h1>
+        <p class="hero-lead">很多读者在讨论区反复问同一句话——乱最新的小说到底写到哪儿了？这份专题把乱近期的作品序列、连载状态、更新节奏与阅读入口集中在一起，方便一次看清。无论你想补前面的旧作，还是只想跟上最新一卷的章节，都能在这里找到清晰的线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看最新连载清单</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6 部</b><span>主线作品在列</span></div>
+          <div class="stat"><b>每周 3 更</b><span>常规更新节奏</span></div>
+          <div class="stat"><b>12 月 3 日</b><span>最近一次整理</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色下的山脉风景，呼应乱最新小说中的玄幻世界与旅途意象" loading="lazy">
+        <div class="hero-card-body">
+          <div class="tag-row" style="margin-bottom:.6rem">
+            <span class="tag accent">正在连载</span>
+            <span class="tag">玄幻</span>
+            <span class="tag">东方幻想</span>
+          </div>
+          <h3>新卷已进入中段推进</h3>
+          <p>最新一卷的世界观边界继续外扩，主角线的成长节奏明显加快，配角群像也开始收束各自的伏笔。想了解详细的读前提示与争议点，往下看「作品点评」栏目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Overview</span>
+          <h2 id="overviewTitle">为什么大家都在追乱最新的小说</h2>
+        </div>
+        <p>把关键词说白一点：读者关注的从来不只是“新”，而是“新得值不值得追”。乱的写作有几个稳定特征，构成了长期追更的理由。</p>
+      </div>
+      <div class="article-grid">
+        <article class="post">
+          <h3>世界观的持续扩张</h3>
+          <p>乱的玄幻体系往往不是一次给全，而是随着卷数推进逐层揭开。早期看似闲笔的设定，常常在中后段成为关键规则，这让追乱最新的小说的读者形成了天然的“考据习惯”。</p>
+        </article>
+        <article class="post">
+          <h3>战斗与节奏的平衡</h3>
+          <p>打斗场面写得紧凑，但乱的章节很少只有打斗。日常、谋划、情感线交替出现，让连载阅读不会疲劳。最新几卷里，长篇布局与短促高潮的切换更加明显。</p>
+        </article>
+        <article class="post">
+          <h3>配角不留白</h3>
+          <p>不少读者评价，乱的配角有各自的动机与代价。最新卷中，几位早前只露过一面的角色重新登场，补上了前期留下的身份谜题，这也是本卷追更讨论最集中的部分。</p>
+        </article>
+        <article class="post">
+          <h3>更新稳定的阅读预期</h3>
+          <p>对追更党来说，稳定比爆发更重要。乱近期的更新节奏基本维持在每周数次，章节长度也相对均衡，这让读者能够安排自己的阅读时间，而不必守着不定期的“放更”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="sec-alt" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Works</span>
+          <h2 id="worksTitle">乱最新的小说与作品线一览</h2>
+        </div>
+        <p>下面按阅读优先级整理了乱近期的主要作品线。可以按题材筛选，也可以直接搜索书名或标签，找到你想追的那一本。</p>
+      </div>
+
+      <div class="search-bar">
+        <input type="search" id="workSearch" placeholder="搜索作品名、题材或关键词，例如：玄幻、师门、航海…" aria-label="搜索作品">
+        <button class="btn btn-ghost" type="button" id="resetSearch">清空筛选</button>
+      </div>
+      <div class="filter-chips" id="filterChips" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="玄幻" type="button">玄幻</button>
+        <button class="chip" data-filter="仙侠" type="button">仙侠</button>
+        <button class="chip" data-filter="都市" type="button">都市</button>
+        <button class="chip" data-filter="冒险" type="button">冒险</button>
+      </div>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-tags="玄幻 东方幻想" data-title="天穹残卷">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="雾色中的群山与林木，对应玄幻小说天穹残卷的修行地域描摹" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row" style="margin-bottom:.5rem"><span class="tag accent">连载中</span><span class="tag">玄幻</span></div>
+            <h3>天穹残卷</h3>
+            <p>乱最新的小说序列里篇幅最重的一部。以残缺的天穹规则为核心设定，主角在一次意外中得到残卷，从此走上修补规则的逆旅。本卷重点在“代价”二字，力量增长与失去同时发生。</p>
+            <div class="card-meta">
+              <span>卷次 · 第七卷</span>
+              <button class="like-btn" type="button" data-like="1" aria-label="点赞天穹残卷">♥ <span class="count">1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="仙侠 东方幻想" data-title="问剑青冥">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="云海之上的雪山峰顶，对应仙侠小说问剑青冥的剑宗山门景象" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row" style="margin-bottom:.5rem"><span class="tag accent">连载中</span><span class="tag">仙侠</span></div>
+            <h3>问剑青冥</h3>
+            <p>以剑道为骨、以门宗兴衰为肉的一部仙侠。乱的写法偏冷峻，少用煽情，靠人物选择推进情节。近期章节中，主角放弃了一条捷径式修行路线，引发读者广泛讨论。</p>
+            <div class="card-meta">
+              <span>卷次 · 第四卷</span>
+              <button class="like-btn" type="button" data-like="2" aria-label="点赞问剑青冥">♥ <span class="count">942</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="冒险 航海 东方幻想" data-title="潮汐图志">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="海浪拍打礁石的海岸线，对应冒险小说潮汐图志的远航场景" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row" style="margin-bottom:.5rem"><span class="tag accent">连载中</span><span class="tag">冒险</span></div>
+            <h3>潮汐图志</h3>
+            <p>节奏最轻快的一部冒险题材。故事围绕一张会随潮汐变化的古图展开，主角团在不断修正的航线上行进。乱的笔法在这里更接近群像冒险故事，适合作为进入其作品世界的入口。</p>
+            <div class="card-meta">
+              <span>卷次 · 第三卷</span>
+              <button class="like-btn" type="button" data-like="3" aria-label="点赞潮汐图志">♥ <span class="count">763</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 悬疑" data-title="深夜取件人">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="夜晚灯带纵横的城市街道，对应都市悬疑小说深夜取件人的城市夜景" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row" style="margin-bottom:.5rem"><span class="tag accent">连载中</span><span class="tag">都市</span></div>
+            <h3>深夜取件人</h3>
+            <p>乱在都市题材上的一次转向。故事从一家只在深夜营业的取件点开始，每件包裹背后牵连一段往事。篇幅短、节奏快，是本系列里“单元结构”最明显的一部。</p>
+            <div class="card-meta">
+              <span>卷次 · 第二卷</span>
+              <button class="like-btn" type="button" data-like="4" aria-label="点赞深夜取件人">♥ <span class="count">1104</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="玄幻 东方幻想" data-title="青铜纪">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="湖畔薄雾与远山轮廓，对应玄幻小说青铜纪的古老遗迹氛围" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row" style="margin-bottom:.5rem"><span class="tag">待续</span><span class="tag">玄幻</span></div>
+            <h3>青铜纪</h3>
+            <p>一部阶段性暂停的旧作，但仍在乱最新的小说讨论区里保持热度。设定偏历史幻想，青铜礼器与部族图腾构成了独特的世界底色。作者在公开场合表示会在主线稍作空档后回归更新。</p>
+            <div class="card-meta">
+              <span>卷次 · 第五卷</span>
+              <button class="like-btn" type="button" data-like="5" aria-label="点赞青铜纪">♥ <span class="count">658</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="仙侠 冒险" data-title="万山渡">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="阳光穿过林地的高大树干，对应仙侠冒险小说万山渡的山林渡口" loading="lazy">
+          <div class="card-body">
+            <div class="tag-row" style="margin-bottom:.5rem"><span class="tag">新作筹备</span><span class="tag">仙侠</span></div>
+            <h3>万山渡</h3>
+            <p>目前公开信息最少、但读者期待值最高的一部。据已释出的片段，故事以“渡口”为意象串联多条人物线，风格上更接近乱早期作品的克制笔调。开更时间尚未确定。</p>
+            <div class="card-meta">
+              <span>卷次 · 筹备中</span>
+              <button class="like-btn" type="button" data-like="6" aria-label="点赞万山渡">♥ <span class="count">521</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的作品，换个关键词试试，例如“玄幻”“冒险”或书名中的字。</p>
+    </div>
+  </section>
+
+  <section id="roadmap" aria-labelledby="roadmapTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Schedule</span>
+          <h2 id="roadmapTitle">更新节奏与阅读顺序建议</h2>
+        </div>
+        <p>追更多的人关心的是节奏。下面把乱最新的小说各条线的推进状态摊开说明，方便你决定从哪一卷切入，以及是否值得等下一更。</p>
+      </div>
+      <div class="progress-list">
+        <div class="progress-item">
+          <div class="pnum">01</div>
+          <div class="pinfo">
+            <h3>天穹残卷 · 第七卷</h3>
+            <p>主线推进中，本周已完成三次更新。当前章节处于中段转折，主角线告一段落，视角暂时切换到配角阵营。</p>
+          </div>
+          <span class="pstate state-live">更新中</span>
+        </div>
+        <div class="progress-item">
+          <div class="pnum">02</div>
+          <div class="pinfo">
+            <h3>深夜取件人 · 第二卷</h3>
+            <p>单元结构较完整，适合一次性读完。本卷后半部分节奏加快，几件包裹的线索开始并线。</p>
+          </div>
+          <span class="pstate state-live">更新中</span>
+        </div>
+        <div class="progress-item">
+          <div class="pnum">03</div>
+          <div class="pinfo">
+            <h3>问剑青冥 · 第四卷</h3>
+            <p>剑道修行线进入收束阶段。作者表示本卷会解决门宗内斗的主线，随后转入更宏观的格局。</p>
+          </div>
+          <span class="pstate state-next">近期更新</span>
+        </div>
+        <div class="progress-item">
+          <div class="pnum">04</div>
+          <div class="pinfo">
+            <h3>潮汐图志 · 第三卷</h3>
+            <p>冒险线已进入后半程，古图的潮汐变化规律基本揭晓，剩下的问题是主角团是否愿意付出代价。</p>
+          </div>
+          <span class="pstate state-next">近期更新</span>
+        </div>
+        <div class="progress-item">
+          <div class="pnum">05</div>
+          <div class="pinfo">
+            <h3>青铜纪 · 第五卷</h3>
+            <p>阶段性暂停，已更新的章节完整保留了主干情节。补读的读者可以直接停在第五卷末，不影响主线理解。</p>
+          </div>
+          <span class="pstate state-done">阶段性完结</span>
+        </div>
+        <div class="progress-item">
+          <div class="pnum">06</div>
+          <div class="pinfo">
+            <h3>万山渡 · 筹备</h3>
+            <p>大纲与人物小传已就位，作者正在打磨开篇。目前只有片段公开，正式开更时间以官方公告为准。</p>
+          </div>
+          <span class="pstate state-done">筹备阶段</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" class="sec-alt" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Review</span>
+          <h2 id="reviewTitle">读者点评与内容解析</h2>
+        </div>
+        <p>这里收录了几篇围绕乱最新作品的解析文字，包括读前提示、争议点与人物线梳理。点击收藏可以保存到你的本地书签状态。</p>
+      </div>
+      <div class="article-grid">
+        <article class="post">
+          <h3>《天穹残卷》第七卷读前提示</h3>
+          <p>本卷开篇即切换视角，第一次读容易误以为主角线被搁置。实际上这是一段必要的铺垫，后续会通过两条线的交汇解释前期伏笔。建议按顺序读，不要跳章。</p>
+          <div class="tag-row" style="margin:.6rem 0"><span class="tag">玄幻</span><span class="tag">解析</span></div>
+          <div class="post-foot">
+            <span class="comment-meta">2026/12/01 · 约 8 分钟</span>
+            <button class="fav-btn" type="button" data-fav="a">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="post">
+          <h3>《问剑青冥》门宗线为何引发争议</h3>
+          <p>争议集中在主角的修行选择上。一部分读者认为放弃捷径显得刻意，另一部分认为这恰恰确立了人物的行为逻辑。两种看法都能在文本中找到支撑，讨论本身就是本作魅力的一部分。</p>
+          <div class="tag-row" style="margin:.6rem 0"><span class="tag">仙侠</span><span class="tag">点评</span></div>
+          <div class="post-foot">
+            <span class="comment-meta">2026/11/27 · 约 6 分钟</span>
+            <button class="fav-btn" type="button" data-fav="b">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="post">
+          <h3>从《潮汐图志》看乱的群像写法</h3>
+          <p>相比玄幻线，这部冒险题材里的群像更松弛。每个角色都有自己的航段与判断，作者不急着让所有人服从主角。这种“允许分歧”的写法，让航海过程有了真实感。</p>
+          <div class="tag-row" style="margin:.6rem 0"><span class="tag">冒险</span><span class="tag">人物</span></div>
+          <div class="post-foot">
+            <span class="comment-meta">2026/11/19 · 约 7 分钟</span>
+            <button class="fav-btn" type="button" data-fav="c">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="post">
+          <h3>都市线的短篇节奏，值得单独读</h3>
+          <p>《深夜取件人》每件包裹都是一个短篇，适合碎片时间阅读。别看篇幅短，反复出现的取件点与那条街，把松散的结构重新串成了一条完整的时间线。</p>
+          <div class="tag-row" style="margin:.6rem 0"><span class="tag">都市</span><span class="tag">结构</span></div>
+          <div class="post-foot">
+            <span class="comment-meta">2026/11/12 · 约 5 分钟</span>
+            <button class="fav-btn" type="button" data-fav="d">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faqTitle">追更常见问题</h2>
+        </div>
+        <p>围绕乱最新的小说，读者最常问到的问题都在这里。点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>第一次接触乱的创作，应该从哪一部开始？</span>
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a"><p>如果喜欢快节奏，可以先读《潮汐图志》，篇幅较短、进入门槛低；如果偏爱厚重世界观，建议从《天穹残卷》第一卷开始顺序阅读，不宜跳读。都市题材的《深夜取件人》则适合课间或通勤时零散阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>乱最新的小说预计多久更新一次？</span>
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a"><p>近期主线作品的常规节奏为每周数次，遇到卷末收束或大纲调整时会略有浮动。建议关注更新公告，比反复刷新目录更省时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>几部作品之间是否有世界观关联？</span>
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a"><p>《天穹残卷》《青铜纪》《万山渡》共享相似的东方幻想底层设定，但各自独立成篇，不读其他作品也不影响理解。《潮汐图志》与《深夜取件人》则是完全独立的故事线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>《青铜纪》暂停后还会继续吗？</span>
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a"><p>作者已公开表示会在主线作品稍作空档后回归该系列，但具体时间未定。现阶段可以把第五卷末视为一个自然的阶段性收束点，不必急切等待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>想参与讨论有什么合适的渠道？</span>
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a"><p>不少读者会在作品的读者专区交流剧情分析与人物推测。建议讨论时标注章节范围，避免剧透影响其他人的阅读体验，这也是该读者圈长期形成的共识。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="sec-alt" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">Community</span>
+          <h2 id="communityTitle">读者社区与追更动态</h2>
+        </div>
+        <p>这里汇集了读者关于乱最新作品的短评与社区动态。观点因人而异，欢迎带着自己的阅读体验来看。</p>
+      </div>
+      <div class="community">
+        <div class="panel">
+          <h3>最新短评</h3>
+          <div class="comment">
+            <div class="avatar">林</div>
+            <div class="comment-body">
+              <b>林间的风</b>
+              <p>追《天穹残卷》到第七卷，最大的感受是作者敢让主角付出真实代价，不是一路开挂。这种诚实在长连载里挺少见。</p>
+              <span class="comment-meta">2 小时前 · 赞 46</span>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar">白</div>
+            <div class="comment-body">
+              <b>白露未晞</b>
+              <p>《问剑青冥》里那段关于捷径的讨论，我反复读了三遍。写得克制，但余地留得很足，可以各自解释。</p>
+              <span class="comment-meta">5 小时前 · 赞 33</span>
+            </div>
+          </div>
+          <div class="comment hidden-comment">
+            <div class="avatar">海</div>
+            <div class="comment-body">
+              <b>海雾行者</b>
+              <p>《潮汐图志》的群像真的很舒服，每个人都在按自己的理由行动，不是围着主角转。推荐给喜欢冒险题材的读者。</p>
+              <span class="comment-meta">昨天 · 赞 28</span>
+            </div>
+          </div>
+          <div class="comment hidden-comment">
+            <div class="avatar">夜</div>
+            <div class="comment-body">
+              <b>夜航信使</b>
+              <p>《深夜取件人》适合睡前读一篇，篇幅不压人，但每篇收尾都留一点余味。近期几章开始收线，有点舍不得。</p>
+              <span class="comment-meta">昨天 · 赞 21</span>
+            </div>
+          </div>
+          <button class="btn btn-ghost more-comments" type="button" id="moreComments" aria-expanded="false">展开更多短评</button>
+        </div>
+        <div class="panel">
+          <h3>本期社区动态</h3>
+          <ul class="side-list">
+            <li><b>12 月 3 日</b>天穹残卷第七卷中段，讨论帖数量明显上升，争议集中在配角视角切换是否必要。</li>
+            <li><b>12 月 1 日</b>读者自发整理的“乱作品时间线”更新到第四版，覆盖六部作品的主要事件。</li>
+            <li><b>11 月 28 日</b>《万山渡》片段释出，读者讨论主角设定的把握方向，观点分化较明显。</li>
+            <li><b>11 月 22 日</b>《潮汐图志》古图设定引发考据热潮，有读者据此推测后续航程节点。</li>
+            <li><b>11 月 15 日</b>《深夜取件人》第二卷单元结构获好评，短篇阅读成为新读者入口。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">不错过乱最新的小说更新</h2>
+          <p>留下邮箱地址，更新公告、卷末总结与读者讨论纪要会整理后定期发送。我们只看重内容质量，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="subEmail" class="sr-only" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="subEmail" placeholder="your@email.com" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2 id="aboutTitle">关于本专题</h2>
+        </div>
+        <p>我们持续跟踪乱最新的小说系列，把分散在各处的更新信息整理成便于阅读的结构。</p>
+      </div>
+      <p style="max-width:80ch;color:var(--ink-2)">本专题以乱最新的小说为核心，整理了六部主要作品的连载状态、题材标签与推进节奏。内容由读者讨论与公开信息汇总而成，用于帮助新老读者快速了解作品序列。每一卷的阅读体验都因人而异，页面中的点评与解析仅供参考。我们会随作品更新持续修订条目，也欢迎读者反馈发现的信息偏差。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>乱最新的小说</h3>
+        <p>聚焦乱新作连载与作品序列的追更专题，梳理更新状态、章节结构与读者讨论，帮助读者更从容地安排阅读节奏。</p>
+      </div>
+      <div>
+        <h3>作品线</h3>
+        <a href="#works">天穹残卷</a>
+        <a href="#works">问剑青冥</a>
+        <a href="#works">潮汐图志</a>
+        <a href="#works">深夜取件人</a>
+      </div>
+      <div>
+        <h3>专题栏目</h3>
+        <a href="#overview">作品速览</a>
+        <a href="#roadmap">更新节奏</a>
+        <a href="#review">作品点评</a>
+        <a href="#faq">追更问答</a>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <a href="#community">读者社区</a>
+        <a href="#top">回到页首</a>
+        <a href="#faq">常见问题</a>
+        <a href="#community">短评与动态</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 乱最新的小说专题 · 读者整理</span>
+      <span>最近整理时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "乱最新的小说",
+  "url": "https://example.com/luanzuixinxiaoshuo",
+  "description": "乱最新的小说专题，梳理乱新作连载状态、作品序列、更新节奏与读者点评。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "乱最新的小说专题",
+    "url": "https://example.com/luanzuixinxiaoshuo"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "第一次接触乱的创作，应该从哪一部开始？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "如果喜欢快节奏，可以先读《潮汐图志》；如果偏爱厚重世界观，建议从《天穹残卷》第一卷开始顺序阅读。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "乱最新的小说预计多久更新一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "近期主线作品的常规节奏为每周数次，遇到卷末收束或大纲调整时会略有浮动。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "几部作品之间是否有世界观关联？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "《天穹残卷》《青铜纪》《万山渡》共享相似的东方幻想底层设定，但各自独立成篇，不影响理解。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快去分享吧');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+      if(liked) showToast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? (panel.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  if(moreBtn){
+    moreBtn.addEventListener('click', function(){
+      var hidden = document.querySelectorAll('.hidden-comment');
+      var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+      hidden.forEach(function(el){
+        el.classList.toggle('show', !expanded);
+      });
+      moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      moreBtn.textContent = expanded ? '展开更多短评' : '收起短评';
+    });
+  }
+
+  /* ---------- 筛选与搜索 ---------- */
+  var workGrid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var noResult = document.getElementById('noResult');
+  var resetBtn = document.getElementById('resetSearch');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchQuery = !q || title.toLowerCase().indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilters);
+  }
+  if(resetBtn){
+    resetBtn.addEventListener('click', function(){
+      searchInput.value = '';
+      activeFilter = 'all';
+      chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === 'all'); });
+      applyFilters();
+      showToast('已清空筛选条件');
+    });
+  }
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = document.getElementById('subEmail').value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if(!ok){
+        subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      }else{
+        subMsg.textContent = '订阅成功，更新公告将发送到 ' + email;
+        subForm.reset();
+        showToast('订阅已提交');
+      }
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(toTop) toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
